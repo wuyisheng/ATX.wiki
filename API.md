@@ -21,22 +21,22 @@ d.try_tap_image(key=None, local_object_path=None, timeout=0.6, frequency=0.3, de
 d.tap_image() 
 
 #  判断图片是否存在
-exists(key=None, local_object_path=None, delay=0)
+d.exists(key=None, local_object_path=None, delay=0)
 
 # 等待图片出现
-wait_image(key=None)
+d.wait_image(key=None)
 
 # 试图点击文字，full_match表示必须文字信息完全一致
-try_tap_text(text="", timeout=0.6, frequency=0.3, delay=0, full_match=True)
+d.try_tap_text(text="", timeout=0.6, frequency=0.3, delay=0, full_match=True)
 
 # 用法同上，失败会报错，中止流程
-tap_text(text="", timeout=15, frequency=0.3, delay=0, full_match=True)
+d.tap_text(text="", timeout=15, frequency=0.3, delay=0, full_match=True)
 
 # 找到全部包含目标文字的信息
-find_text(text="")
+d.find_text(text="")
 
 # 一次检查，判断文字存不存在
-exists_text(text="")
+d.exists_text(text="")
 
 d.stop() # 关闭当前实例子
 
